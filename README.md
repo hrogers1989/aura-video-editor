@@ -75,3 +75,4 @@ Yes. You can align several audio clips to a single camera reference track, and e
 Aura Video Editor is a product of Aura Labs. Windows and DirectX are trademarks of Microsoft Corporation. H.264 and H.265 codec licensing is handled by their respective patent pools; sample footage and LUT packs are provided under their own terms.
 
 <!-- m:8d346a9fe7 -->
+
